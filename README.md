@@ -2,24 +2,39 @@
 
 ### Founder — [19IO.COM](https://19io.com) | Web Hosting & Developer | Dhaka, Bangladesh
 
-I build hosting businesses and the software that runs them — from WHMCS storefronts and payment systems to Telegram bots that manage the whole business.
+Founder of 19IO.COM. I build hosting businesses, WHMCS platforms, AI systems — and the software that runs them.
 
 ---
 
 ## What I Do
 
-- **Founder, 19IO.COM** — Web hosting company serving customers across Bangladesh
-- **Web Hosting & Domains** — Shared hosting, reseller hosting, VPS, domains, DNS & SSL setup
-- **WHMCS Management** — Storefront, products, pricing, billing & automation
-- **PHP Web Developer** — Custom web applications & business tools
-- **Payment Pages** — bKash & Nagad cashier pages with payment-number & TrxID verification
-- **Telegram Bot Developer** — Bots that manage orders, withdrawals, balances, ledgers & notifications
-- **Payment Gateway Integration** — bKash, Nagad & SMS gateway integration
-- **Server Administration** — cPanel / WHM, Linux servers, VPS setup & management
-- **WordPress** — Website setup, management & troubleshooting
-- **Desktop Apps** — Windows apps in Python (Tkinter), like brightness-tray
-- **Bangla Tech Guides** — Hosting tutorials in Bangla, for everyone
-- **Business Automation** — Systems that run orders, payments & support on their own
+- **Founder, 19IO.COM** — [19io.com](https://19io.com)
+- **WHMCS License Provider**
+- **WHMCS Management**
+- **Web Hosting Management**
+- **Domain Registrar**
+- **Server Administration**
+- **WordPress Development**
+- **Desktop App Developer**
+- **Android App Developer**
+- **Business Automation**
+- **AI Engineering** — AI system development
+- **AI Agent Development**
+- **Telegram Bot Developer**
+- **Website Developer**
+- **App Developer**
+- **Software Developer**
+
+---
+
+## Founder Of
+
+| Brand | Website |
+| ----- | ------- |
+| **19IO.COM** | [19io.com](https://19io.com) |
+| **SMTPay** | [smtpay.space](https://smtpay.space) |
+| **SoDNS** | [sodns.cyou](https://sodns.cyou) |
+| **WorkNova** | [worknova.cfd](https://worknova.cfd) |
 
 ---
 
@@ -68,12 +83,6 @@ I build hosting businesses and the software that runs them — from WHMCS storef
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 ![Tkinter](https://img.shields.io/badge/Tkinter-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-### Payments & Business
-![bKash](https://img.shields.io/badge/bKash-E2136E?style=for-the-badge)
-![Nagad](https://img.shields.io/badge/Nagad-F6921E?style=for-the-badge)
-![Payment Gateway](https://img.shields.io/badge/Payment_Gateway-4CAF50?style=for-the-badge)
-![SMS Gateway](https://img.shields.io/badge/SMS_Gateway-FF9800?style=for-the-badge)
-
 ---
 
 ## Featured Projects
@@ -89,7 +98,7 @@ I build hosting businesses and the software that runs them — from WHMCS storef
 
 - 📍 **Based in:** Dhaka, Bangladesh
 - 🏢 **Company:** 19 IO HOST — [19io.com](https://19io.com)
-- 💻 **Focus:** Hosting, PHP development, Telegram bots & payment systems
+- 💻 **Focus:** Hosting, WHMCS, AI systems, Telegram bots & software development
 - 📚 **Open source:** Bangla hosting guides & free desktop tools
 
 ---
