@@ -11,7 +11,7 @@ I build hosting businesses and the software that runs them — from WHMCS storef
 - **Founder, 19IO.COM** — Web hosting company serving customers across Bangladesh
 - **Web Hosting & Domains** — Shared hosting, reseller hosting, VPS, domains, DNS & SSL setup
 - **WHMCS Management** — Storefront, products, pricing, billing & automation
-- **PHP Web Developer** — Merchant / Agent / Admin payment applications
+- **PHP Web Developer** — Custom web applications & business tools
 - **Payment Pages** — bKash & Nagad cashier pages with payment-number & TrxID verification
 - **Telegram Bot Developer** — Bots that manage orders, withdrawals, balances, ledgers & notifications
 - **Payment Gateway Integration** — bKash, Nagad & SMS gateway integration
